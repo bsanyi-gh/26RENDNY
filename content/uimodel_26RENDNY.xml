@@ -1,9 +1,68 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="26RENDNY" info="RENDELKEZÉS a 2026. évre vonatkozóan a társaságiadó-előleg kedvezményezett célra történő felajánlásáról az 1996. évi LXXXI. törvény 24/A § (1) és (4) bekezdése alapján" mainDocumentId="26RENDNY" major="2" minor="0" mukodesiMod="KIAJANLAS" name="26RENDNY" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Rendelkezés a 2026. évre vonatkozóan a társasági adó-előleg kedvezményezett célra történő felajánlásáról az 1996. évi LXXXI. törvény 24/A. § (1) és (4) bekezdése alapján" webName="26RENDNY" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="26RENDNY" info="RENDELKEZÉS a 2026. évre vonatkozóan a társaságiadó-előleg kedvezményezett célra történő felajánlásáról az 1996. évi LXXXI. törvény 24/A § (1) és (4) bekezdése alapján" mainDocumentId="26RENDNY" major="3" minor="0" mukodesiMod="KIAJANLAS" name="26RENDNY" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Rendelkezés a 2026. évre vonatkozóan a társasági adó-előleg kedvezményezett célra történő felajánlásáról az 1996. évi LXXXI. törvény 24/A. § (1) és (4) bekezdése alapján" webName="26RENDNY" webOnell="false">
     <Form id="26RENDNY" name="26RENDNY" webDefaultLength="4" webInfo="Rendelkezés a 2026. évre vonatkozóan a társasági adó-előleg kedvezményezett célra történő felajánlásáról az 1996. évi LXXXI. törvény 24/A. § (1) és (4) bekezdése alapján" webName="26RENDNY">
+        <Assistant id="120141" name="AZONOSÍTÓ ADATOK" pos="1"/>
+        <Assistant id="120145" name="Adózó adatai" pos="1">
+            <FieldGroupId>120015</FieldGroupId>
+        </Assistant>
+        <Assistant id="120146" name="Ügyintéző adatai" pos="2">
+            <FieldGroupId>120060</FieldGroupId>
+        </Assistant>
+        <Assistant id="120147" name="Bevallás jellemzői" pos="3">
+            <FieldGroupId>120017</FieldGroupId>
+        </Assistant>
+        <Assistant id="120142" name="[RNYIL-01] Rendelkezőnyilatkozat kedvezményezett célra történő adó-felajánlásról (Látványcsapatsport támogatása)" pos="2">
+            <FieldGroupId>120057</FieldGroupId>
+            <FieldGroupId>120011</FieldGroupId>
+            <FieldGroupId>120012</FieldGroupId>
+            <FieldGroupId>120013</FieldGroupId>
+            <FieldGroupId>120086</FieldGroupId>
+        </Assistant>
+        <Assistant id="120143" name="[RNYIL-02] Rendelkezőnyilatkozat kedvezményezett  célra történő adó-felajánlásról (Filmalkotás támogatása)" pos="3">
+            <FieldGroupId>120058</FieldGroupId>
+            <FieldGroupId>120008</FieldGroupId>
+            <FieldGroupId>120009</FieldGroupId>
+        </Assistant>
+        <Assistant id="120144" name="[01] Rendelkezés a társaságiadó-előlegekről  illetve azok módosításáról" pos="4">
+            <FieldGroupId>120005</FieldGroupId>
+            <FieldGroupId>120006</FieldGroupId>
+        </Assistant>
         <Assistants>
-            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
-            <TileAssistants/>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0">
+                <AssistantItem id="120141" leaf="false" name="AZONOSÍTÓ ADATOK" parentId="ROOT_ASSISTANTITEM" pos="1">
+                    <AssistantItem id="120145" leaf="true" name="Adózó adatai" parentId="120141" pos="1">
+                        <FieldGroupId>120015</FieldGroupId>
+                    </AssistantItem>
+                    <AssistantItem id="120146" leaf="true" name="Ügyintéző adatai" parentId="120141" pos="2">
+                        <FieldGroupId>120060</FieldGroupId>
+                    </AssistantItem>
+                    <AssistantItem id="120147" leaf="true" name="Bevallás jellemzői" parentId="120141" pos="3">
+                        <FieldGroupId>120017</FieldGroupId>
+                    </AssistantItem>
+                </AssistantItem>
+                <AssistantItem id="120142" leaf="true" name="[RNYIL-01] Rendelkezőnyilatkozat kedvezményezett célra történő adó-felajánlásról (Látványcsapatsport támogatása)" parentId="ROOT_ASSISTANTITEM" pos="2">
+                    <FieldGroupId>120057</FieldGroupId>
+                    <FieldGroupId>120011</FieldGroupId>
+                    <FieldGroupId>120012</FieldGroupId>
+                    <FieldGroupId>120013</FieldGroupId>
+                    <FieldGroupId>120086</FieldGroupId>
+                </AssistantItem>
+                <AssistantItem id="120143" leaf="true" name="[RNYIL-02] Rendelkezőnyilatkozat kedvezményezett  célra történő adó-felajánlásról (Filmalkotás támogatása)" parentId="ROOT_ASSISTANTITEM" pos="3">
+                    <FieldGroupId>120058</FieldGroupId>
+                    <FieldGroupId>120008</FieldGroupId>
+                    <FieldGroupId>120009</FieldGroupId>
+                </AssistantItem>
+                <AssistantItem id="120144" leaf="true" name="[01] Rendelkezés a társaságiadó-előlegekről  illetve azok módosításáról" parentId="ROOT_ASSISTANTITEM" pos="4">
+                    <FieldGroupId>120005</FieldGroupId>
+                    <FieldGroupId>120006</FieldGroupId>
+                </AssistantItem>
+            </AssistantItem>
+            <TileAssistants>
+                <TileAssistantItem id="120141"/>
+                <TileAssistantItem id="120142"/>
+                <TileAssistantItem id="120143"/>
+                <TileAssistantItem id="120144"/>
+            </TileAssistants>
         </Assistants>
         <Attachements>
             <ATCSIZES size="5MB" sum_size="5MB" rsize="5242880" rsum_size="5242880"/>
@@ -369,11 +428,11 @@
         </FieldGroup>
         <FieldGroup defaultGroup="false" index="5" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120012" name="E) Kedvezményezett célra felajánlott összeg forintban" wId="FG6">
             <Fid>0B0001E0115AA</Fid>
-            <Layout label="115. Látványcsapatsport támogatása [Tao. tv. 24/A. § (3) b)]" type="SUBTITLE" wId="FG6_ST1">
+            <Layout label="115. Látványcsapatsport támogatása [Tao. tv. 24/A. § (3) b)]  (Ft)" type="SUBTITLE" wId="FG6_ST1">
                 <Layout type="GROUP" wId="FG6_ST1_G1">
                     <Layout type="INLINE" wId="FG6_ST1_G1_I1">
                         <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST1_G1_I1_IG1">
-                            <Field ariaText="115. Látványcsapatsport támogatása [Tao. tv. 24/A. § (3) b)]" id="0B0001E0115AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[RNYIL_01]A115" webLength="4" wId="FG6_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="D_27220.html" irids="3" maxLength="20" metaType="2"/>
+                            <Field ariaText="115. Látványcsapatsport támogatása [Tao. tv. 24/A. § (3) b)]  (Ft)" id="0B0001E0115AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[RNYIL_01]A115" webLength="4" wId="FG6_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="D_27220.html" irids="3" maxLength="20" metaType="2"/>
                         </Layout>
                     </Layout>
                 </Layout>
@@ -609,11 +668,11 @@
         </FieldGroup>
         <FieldGroup defaultGroup="false" index="10" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120009" name="J) Kedvezményezett célra felajánlott összeg forintban" wId="FG10">
             <Fid>0C0001E0215AA</Fid>
-            <Layout label="215. Filmalkotás támogatása [Tao. tv. 24/A. § (3) a)]" type="SUBTITLE" wId="FG10_ST1">
+            <Layout label="215. Filmalkotás támogatása [Tao. tv. 24/A. § (3) a)]  (Ft)" type="SUBTITLE" wId="FG10_ST1">
                 <Layout type="GROUP" wId="FG10_ST1_G1">
                     <Layout type="INLINE" wId="FG10_ST1_G1_I1">
                         <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_ST1_G1_I1_IG1">
-                            <Field ariaText="215. Filmalkotás támogatása [Tao. tv. 24/A. § (3) a)]" id="0C0001E0215AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[RNYIL_02]A215" webLength="4" wId="FG10_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="D_27251.html" irids="3" maxLength="20" metaType="2"/>
+                            <Field ariaText="215. Filmalkotás támogatása [Tao. tv. 24/A. § (3) a)]  (Ft)" id="0C0001E0215AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[RNYIL_02]A215" webLength="4" wId="FG10_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="D_27251.html" irids="3" maxLength="20" metaType="2"/>
                         </Layout>
                     </Layout>
                 </Layout>
@@ -1445,16 +1504,14 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>16960</CalcId>
-            <CalcId>3</CalcId>
-            <CalcId>158</CalcId>
             <CalcId>211</CalcId>
+            <CalcId>3</CalcId>
             <Msg>[RNYIL-02] Az RNYIL-02 menüpont nem tölthető ki, amíg a filmalkotás kedvezményezetti cél kódkockája nincs bejelölve! (Hibakód=&lt;M138&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="warning">
             <CalcId>16959</CalcId>
-            <CalcId>2</CalcId>
-            <CalcId>161</CalcId>
             <CalcId>210</CalcId>
+            <CalcId>2</CalcId>
             <Msg>[RNYIL-01] Az RNYIL-01 menüpont nem tölthető ki, amíg a látvány-csapatsport kedvezményezetti cél kódkockája nincs bejelölve! (Hibakód=&lt;M137&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="warning">
@@ -1673,191 +1730,185 @@
             <CalcId>100003</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="20" msgLevel="warning">
-            <CalcId>230</CalcId>
-            <CalcId>231</CalcId>
-            <CalcId>229</CalcId>
-            <Msg>Kérjük egy kedvezményezetti célt válasszon (látvány-csapatsport vagy filmalkotás) a felajánlás megtételéhez. (Hibakód=&lt;M164&gt;)</Msg>
-        </Message>
-        <Message id="21" msgLevel="error">
+        <Message id="20" msgLevel="error">
             <CalcId>162</CalcId>
             <Msg>[Főlap] Amennyiben adózó igazolással rendelkezik a [Főlap] megfelelő kockájának kitöltése kötelező. ("Igazolással rendelkezik") (Hibakód=&lt;1068045/M120&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="error">
+        <Message id="21" msgLevel="error">
             <CalcId>115</CalcId>
             <Msg>Az adózó azonosító adatai között az  "adózó adószáma/csoportazonosító száma" kötelezően kitöltendő mező. (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="23" msgLevel="error">
+        <Message id="22" msgLevel="error">
             <CalcId>116</CalcId>
             <Msg>Az adózó adószámának/csoportazonosító számának igazgatósági kódja 02-20, 41-44, 51 lehet. (Hibakód=&lt;M026&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="error">
+        <Message id="23" msgLevel="error">
             <CalcId>117</CalcId>
             <Msg>A nyomtatványt csak társaságok tölthetik ki! Az adószám/csoportazonosító szám első számjegye 1,2,3 lehet. (Hibakód=&lt;M048&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="error">
+        <Message id="24" msgLevel="error">
             <CalcId>118</CalcId>
             <Msg>Adózó adószáma/csoportazonosító szám hibás.  (Hibakód=&lt;M179&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="error">
+        <Message id="25" msgLevel="error">
             <CalcId>16890</CalcId>
             <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1066150/b002&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="error">
+        <Message id="26" msgLevel="error">
             <CalcId>16891</CalcId>
             <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1065936/b006&gt;)</Msg>
         </Message>
-        <Message id="28" msgLevel="error">
+        <Message id="27" msgLevel="error">
             <CalcId>16909</CalcId>
             <Msg>[KÜLFÖLDI] Kiutalást kért és nem adott meg utalási adato(ka)t a kiutaláshoz! (sem belföldi számlaszám, sem belföldi postai utalási cím, sem külföldi utalási adat nincs kitöltve) (Hibakód=&lt;1066070/u001&gt;)</Msg>
         </Message>
-        <Message id="29" msgLevel="error">
+        <Message id="28" msgLevel="error">
             <CalcId>16910</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő visszaigénylős bizonylaton kizárólag külföldi utalási adat van megadva, ezért a külföldi fizetési számlaszám és/vagy IBAN és a DEVIZANEM kód, a SWIFT kód, az országkód és a külföldi pénzügyi szolgáltató neve és címe, számlatulajdonos neve mezőket MIND ki kell tölteni. (Hibakód=&lt;1066032/u003&gt;)</Msg>
         </Message>
-        <Message id="30" msgLevel="error">
+        <Message id="29" msgLevel="error">
             <CalcId>16911</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő  visszaigénylős bizonylaton a belföldi BANKI, a belföldi POSTAI illetve a KÜLFÖLDI banki utalási adatok közül CSAK egyfajta adatok tölthetők ki! (Hibakód=&lt;1066153/u006&gt;)</Msg>
         </Message>
-        <Message id="31" msgLevel="error">
+        <Message id="30" msgLevel="error">
             <CalcId>16912</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő  visszaigénylős bizonylaton a SWIFT kód kizárólag 8 vagy 11 karakter hosszú lehet! (Hibakód=&lt;1065939/u007&gt;)</Msg>
         </Message>
-        <Message id="32" msgLevel="error">
+        <Message id="31" msgLevel="error">
             <CalcId>16913</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő  visszaigénylős bizonylaton megadott országkód hibás vagy nem érvényes! (Hibakód=&lt;1066100/u008&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="error">
+        <Message id="32" msgLevel="error">
             <CalcId>16914</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő  visszaigénylős bizonylaton az IBAN kódkocka csak külföldi fizetési számlaszám megadása esetén tölthető ki! (Hibakód=&lt;1066125/u009&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="error">
+        <Message id="33" msgLevel="error">
             <CalcId>16915</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő visszaigénylős bizonylaton a külföldi fizetési számlaszám vagy nem IBAN, vagy az IBAN hibásan van megadva! (IBAN számlaszám 1-2. karaktere kizárólag érvényes országkód, 3-4. karakter csak numerikus lehet) (Hibakód=&lt;1066126/u010&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="error">
+        <Message id="34" msgLevel="error">
             <CalcId>16916</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő visszaigénylős bizonylaton megadott országkódhoz az IBAN kódkockát ki kell tölteni! (Hibakód=&lt;1066001/u011&gt;)</Msg>
         </Message>
-        <Message id="36" msgLevel="error">
+        <Message id="35" msgLevel="error">
             <CalcId>16917</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő visszaigénylős bizonylaton az IBAN kódkocka kitöltött, de a külföldi fizetési számlaszám első két karaktere különbözik az országkódtól! (Hibakód=&lt;1066071/u013&gt;)</Msg>
         </Message>
-        <Message id="37" msgLevel="error">
+        <Message id="36" msgLevel="error">
             <CalcId>16918</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő visszaigénylős bizonylaton megadott devizanemkóddal külföldi utalás NEM teljesíthető! (Hibakód=&lt;1065940/u012&gt;)</Msg>
         </Message>
-        <Message id="38" msgLevel="error">
+        <Message id="37" msgLevel="error">
             <CalcId>16919</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő visszaigénylős bizonylaton megadott országkódnak magyartól (HU) eltérőnek kell lenni! (Hibakód=&lt;1065941/u015&gt;)</Msg>
         </Message>
-        <Message id="39" msgLevel="error">
+        <Message id="38" msgLevel="error">
             <CalcId>16920</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő visszaigénylős bizonylaton külföldi számlaszámként megadott HU kezdetű számlaszám belföldi, ezért külföldi utaláshoz nem adható meg! (Hibakód=&lt;1066127/u016&gt;)</Msg>
         </Message>
-        <Message id="40" msgLevel="error">
+        <Message id="39" msgLevel="error">
             <CalcId>16921</CalcId>
             <Msg>[KÜLFÖLDI] Az utalásra jogosult adózót érintő visszaigénylős bizonylaton megadott SWIFT kód belföldi pénzintézetet jelöl, ezért külföldi utaláshoz nem adható meg! (Hibakód=&lt;1065942/u017&gt;)</Msg>
         </Message>
-        <Message id="41" msgLevel="error">
+        <Message id="40" msgLevel="error">
             <CalcId>16922</CalcId>
             <Msg>A devizanemkódnak megfelelő devizanem megnevezést kell megadni. (Hibakód=&lt;1066154/u021&gt;)</Msg>
         </Message>
-        <Message id="42" msgLevel="error">
+        <Message id="41" msgLevel="error">
             <CalcId>16951</CalcId>
             <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1065995/a003&gt;)</Msg>
         </Message>
-        <Message id="43" msgLevel="error">
+        <Message id="42" msgLevel="error">
             <CalcId>16964</CalcId>
             <Msg>Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;1066148/z019&gt;)</Msg>
         </Message>
-        <Message id="44" msgLevel="error">
+        <Message id="43" msgLevel="error">
             <CalcId>16965</CalcId>
             <Msg>A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;1066149/z020&gt;)</Msg>
         </Message>
-        <Message id="45" msgLevel="error">
+        <Message id="44" msgLevel="error">
             <CalcId>16966</CalcId>
             <Msg>[REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;1066056/z021&gt;)</Msg>
         </Message>
-        <Message id="46" msgLevel="error">
+        <Message id="45" msgLevel="error">
             <CalcId>16967</CalcId>
             <Msg>[REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;1065963/z022&gt;)</Msg>
         </Message>
-        <Message id="47" msgLevel="warning">
+        <Message id="46" msgLevel="warning">
             <CalcId>119</CalcId>
             <Msg>[RNYIL-01, RNYIL-02] Ha a lapok közül akár egy is kitöltött, felül kell vizsgálni a kitöltést. Kötelező ügyintézői felülvizsgálatra kijelölt hibakód. Erről a hibakódról az adózót kiértesíteni nem kell. (Ha a rendelkezésen más hibakód vagy hibakódok vannak, a kiértesítés kizárólag az egyéb hibakódokat tartalmazza.) (Hibakód=&lt;1068044/M087&gt;)</Msg>
         </Message>
-        <Message id="48" msgLevel="warning">
+        <Message id="47" msgLevel="warning">
             <CalcId>167</CalcId>
             <Msg>Az adóhatóság által hibásnak minősített rendelkezés vonalkódja mezőt csak akkor töltse ki, ha hibásan benyújtott 26RENDNY bevallásáról értesítő levelet kapott. Javító bevallás esetén a teljes bevallást meg kell ismételni az új adatokkal! (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
-        <Message id="49" msgLevel="error">
+        <Message id="48" msgLevel="error">
             <CalcId>164</CalcId>
             <Msg>Ha a "Korábbi rendelkezésemet módosítani kívánom" mező jelölt, kötelező kitölteni a "Módosítandó rendelkezés vonalkódja"mezőt. (Hibakód=&lt;M008&gt;)</Msg>
         </Message>
-        <Message id="50" msgLevel="error">
+        <Message id="49" msgLevel="error">
             <CalcId>165</CalcId>
             <Msg>A rendelkezés jellemzői mezőcsoport "Módosítandó nyilatkozat vonalkódja" mezőben feltüntetett bárkód formailag helytelen. Kérjük javítsa!  (Hibakód=&lt;M030&gt;)</Msg>
         </Message>
-        <Message id="51" msgLevel="error">
+        <Message id="50" msgLevel="error">
             <CalcId>127</CalcId>
             <Msg>Az adózó neve kötelezően kitöltendő! (Hibakód=&lt;M032&gt;)</Msg>
         </Message>
-        <Message id="52" msgLevel="error">
+        <Message id="51" msgLevel="error">
             <CalcId>168</CalcId>
             <CalcId>170</CalcId>
             <Msg>Ha az ügyintéző neve ki van töltve, akkor a telefonszámát is kérjük kitölteni! Ha a telefonszám kitöltött az ügyintéző nevét is kérjük kitölteni. (Hibakód=&lt;M039&gt;)</Msg>
         </Message>
-        <Message id="53" msgLevel="warning">
+        <Message id="52" msgLevel="warning">
             <CalcId>169</CalcId>
             <Msg>Az "Ügyintéző neve és telefonszáma" mezőt szíveskedjen kitölteni az esetleges kapcsolatfelvétel megkönnyítése érdekében. (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="54" msgLevel="error">
+        <Message id="53" msgLevel="error">
             <CalcId>130</CalcId>
             <CalcId>135</CalcId>
             <Msg>A rendelkezés jellemzői mezőcsoport "Felajánlással érintett időszak" mezői kötelezően kitöltendőek. (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
-        <Message id="55" msgLevel="error">
+        <Message id="54" msgLevel="error">
             <CalcId>131</CalcId>
             <Msg>A felajánlással érintett időszak kezdő dátuma eltérő üzleti év esetén (eltérő üzleti év kódkockája bejelölt) csak 2025. és 2026. naptári évi lehet! (Hibakód=&lt;M045&gt;)</Msg>
         </Message>
-        <Message id="56" msgLevel="error">
+        <Message id="55" msgLevel="error">
             <CalcId>16974</CalcId>
             <CalcId>16956</CalcId>
             <CalcId>16955</CalcId>
             <CalcId>16957</CalcId>
             <Msg>Ha az előlegfizetés gyakorisága negyedéves, akkor a felajánlással érintett időszak kezdetének egyeznie kell a "Negyedévek" részben felsorolt valamelyik negyedév kezdetével. (Hibakód=&lt;M183&gt;)</Msg>
         </Message>
-        <Message id="57" msgLevel="error">
+        <Message id="56" msgLevel="error">
             <CalcId>129</CalcId>
             <Msg>Ha az előlegfizetés gyakorisága = N és nem eltérő üzleti éves adózó, a felajánlással érintett időszak kezdete csak 2026.01.01, 2026.04.01., 2026.07.01, 2026.10.01 lehet.  (Hibakód=&lt;M113&gt;)</Msg>
         </Message>
-        <Message id="58" msgLevel="error">
+        <Message id="57" msgLevel="error">
             <CalcId>132</CalcId>
             <Msg>Ha az előlegfizetés gyakorisága = N és eltérő üzleti éves adózó, a felajánlással érintett időszak kezdetének éve csak 2026 és 2027 lehet, és nem lehet 2026.01.01. (Hibakód=&lt;M114&gt;)</Msg>
         </Message>
-        <Message id="59" msgLevel="error">
+        <Message id="58" msgLevel="error">
             <CalcId>133</CalcId>
             <Msg>Ha az Előlegfizetés gyakorisága = H és nem eltérő üzleti éves adózó, a felajánlással érintett időszak 2026. év bármely hónapjának első napja lehet.  (Hibakód=&lt;M146&gt;)</Msg>
         </Message>
-        <Message id="60" msgLevel="error">
+        <Message id="59" msgLevel="error">
             <CalcId>134</CalcId>
             <Msg>Ha az Előlegfizetés gyakorisága = H és eltérő üzleti éves adózó, a felajánlással érintett időszak kezdetének éve csak 2026 és 2027 lehet, és nem lehet 2026.01.01. (Hibakód=&lt;M147&gt;)</Msg>
         </Message>
-        <Message id="61" msgLevel="error">
+        <Message id="60" msgLevel="error">
             <CalcId>136</CalcId>
             <Msg>A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1066031/n018&gt;)</Msg>
         </Message>
-        <Message id="62" msgLevel="error">
+        <Message id="61" msgLevel="error">
             <CalcId>137</CalcId>
             <Msg>A feljánlással érintett időszak nem lehet egy évnél hosszabb! (Hibakód=&lt;M047&gt;)</Msg>
         </Message>
-        <Message id="63" msgLevel="error">
+        <Message id="62" msgLevel="error">
             <CalcId>144</CalcId>
             <CalcId>16924</CalcId>
             <Msg>Ha az eltérő üzleti év kódkocka üres, akkor a felajánlással érintett időszak záró dátuma csak 2026 lehet!  Ha az eltérő üzleti év kódkocka kitöltött, akkor a záró dátum 2026 vagy 2027 lehet. (Hibakód=&lt;M046&gt;)</Msg>
         </Message>
-        <Message id="64" msgLevel="error">
+        <Message id="63" msgLevel="error">
             <CalcId>16975</CalcId>
             <CalcId>16970</CalcId>
             <CalcId>16971</CalcId>
@@ -1865,37 +1916,41 @@
             <CalcId>16973</CalcId>
             <Msg>Ha az előlegfizetés gyakorisága negyedéves, akkor a felajánlással érintett időszak végének egyeznie kell a "Negyedévek" részben felsorolt valamelyik negyedév végével. (Hibakód=&lt;M184&gt;)</Msg>
         </Message>
-        <Message id="65" msgLevel="error">
+        <Message id="64" msgLevel="error">
             <CalcId>140</CalcId>
             <Msg>Ha az Előlegfizetés gyakorisága = N (negyedéves) és nem eltérős adózó, akkor a felajánlással érintett időszak vége 2026.03.31, 2026.06.30, 2026.09.30, 2026.12.31 lehet. (Hibakód=&lt;M149&gt;)</Msg>
         </Message>
-        <Message id="66" msgLevel="error">
+        <Message id="65" msgLevel="error">
             <CalcId>138</CalcId>
             <Msg>Ha az Előlegfizetés gyakorisága = N (negyedéves), akkor a felajánlással érintett időszak 3, 6, 9, 12 hónapos lehet.  (Hibakód=&lt;M148&gt;)</Msg>
         </Message>
-        <Message id="67" msgLevel="error">
+        <Message id="66" msgLevel="error">
             <CalcId>139</CalcId>
             <Msg>Ha az Előlegfizetés gyakorisága = H (havi), akkor a felajánlással érintett időszak 1-12 hónapos lehet. (Hibakód=&lt;M150&gt;)</Msg>
         </Message>
-        <Message id="68" msgLevel="error">
+        <Message id="67" msgLevel="error">
             <CalcId>141</CalcId>
             <Msg>Ha a felajánlással érintett időszak kezdete valamely hónap elsejére esik, akkor a felajánlással érintett időszak vége valamely hónap utolsó napja lehet.  (Hibakód=&lt;M151&gt;)</Msg>
         </Message>
-        <Message id="69" msgLevel="error">
+        <Message id="68" msgLevel="error">
             <CalcId>143</CalcId>
             <Msg>Ha eltérő üzleti éves adózó, akkor a felajánlással érintett időszak vége napja egy nappal kevesebb, mint a kezdetének napja. (Ha a kezdő dátum napja 30 vagy 31 - ha érvénytelen az egy nappal kevesebbi dátum - akkor 2 vagy 3 nappal kell csökkenteni a dátumot addig, amíg érvényes dátum jön ki).  (Hibakód=&lt;M152&gt;)</Msg>
         </Message>
-        <Message id="70" msgLevel="error">
+        <Message id="69" msgLevel="error">
             <CalcId>128</CalcId>
             <Msg>A rendelkezés jellemzői mezőcsoport "Előlegfizetés gyakorisága" listából kérjük szíveskedjen kiválasztani az előlegfizetés gyakoriságát (havi=H/negyedéves=N) (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
-        <Message id="71" msgLevel="error">
+        <Message id="70" msgLevel="error">
             <CalcId>206</CalcId>
             <Msg>A mérlegforduló mezőben 01.02-től 12.30-ig-től terjedő dátum szerepelhet. (évszám nélkül) (Hibakód=&lt;M156&gt;)</Msg>
         </Message>
-        <Message id="72" msgLevel="error">
+        <Message id="71" msgLevel="error">
             <CalcId>160</CalcId>
             <Msg>A rendelkezés jellege mezőcsoportban kérjük jelölje, hogy mely kedvezményezetti célra kíván felajánlani: "A törvény 24/A. § (3) bekezdés a) pontja szerinti látvány-csapatsport támogatása érdekében" vagy a "A törvény 24/A. § (3) bekezdés b) pontja szerinti filmalkotás támogatása érdekében" mezőjének jelölése kötelező. (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="72" msgLevel="error">
+            <CalcId>229</CalcId>
+            <Msg>Kérjük egy kedvezményezetti célt válasszon (látvány-csapatsport vagy filmalkotás) a felajánlás megtételéhez. (Hibakód=&lt;M164&gt;)</Msg>
         </Message>
         <Message id="73" msgLevel="error">
             <CalcId>17118</CalcId>
@@ -1943,7 +1998,7 @@
         </Message>
         <Message id="80" msgLevel="error">
             <CalcId>17169</CalcId>
-            <Msg>[RNYIL-01] A "Kedvezményezett szervezet sportakadémia" mező akkor jelölhető, ha a "Kedvezményezett szervezet adószáma" mezőben sportakadémia adószáma van feltüntetve. (Hibakód=&lt;M197&gt;)</Msg>
+            <Msg>[RNYIL-01] A "Kedvezményezett szervezet sportakadémia" mező jelölése kötelező, ha a "Kedvezményezett szervezet adószáma" mezőben sportakadémia adószáma van feltüntetve. (Hibakód=&lt;M197&gt;)</Msg>
         </Message>
         <Message id="81" msgLevel="error">
             <CalcId>239</CalcId>

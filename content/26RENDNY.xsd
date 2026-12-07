@@ -2,10 +2,10 @@
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/26RENDNY/2.0.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/26RENDNY/3.0.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/26RENDNY/2.0.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/26RENDNY/3.0.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -720,7 +720,7 @@
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>115. Látványcsapatsport támogatása [Tao. tv. 24/A. § (3) b)] ([RNYIL_01]A115)</documentation>
+               <documentation>115. Látványcsapatsport támogatása [Tao. tv. 24/A. § (3) b)] (Ft) ([RNYIL_01]A115)</documentation>
             </annotation>
             <simpleType>
                <restriction base="string">
@@ -1044,7 +1044,7 @@
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>215. Filmalkotás támogatása [Tao. tv. 24/A. § (3) a)] ([RNYIL_02]A215)</documentation>
+               <documentation>215. Filmalkotás támogatása [Tao. tv. 24/A. § (3) a)] (Ft) ([RNYIL_02]A215)</documentation>
             </annotation>
             <simpleType>
                <restriction base="string">
